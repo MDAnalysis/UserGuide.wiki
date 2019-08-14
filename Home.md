@@ -10,5 +10,7 @@ List of useful general resources:
   - Workshop given in 2015.  Was used as the basis for the 2018 materials, but might have diverged.
 - https://github.com/MDAnalysis/MDAnalysisCookbook
   - A lot of scripts and examples.
+
+More specific examples:
 - https://github.com/MDAnalysis/MDAnalysisTutorial/blob/master/notebooks/eth_hbonds.ipynb
   - A tutorial on manually finding hydrogen bonds in ethanol.  Was written to try and show how the distance calculation building blocks come together.
