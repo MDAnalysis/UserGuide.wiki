@@ -9,6 +9,7 @@ Notes from teleconferences.
    - @lilyminium has admin rights on the repo to be able to fully control development
    - will appear as https://www.mdanalysis.org/UserGuide
    - use CI from https://github.com/MDAnalysis/MDAnalysisTutorial as a starting point
+   - use reST as markup language (added after email discussion)
 2. Start collecting existing resources outside of the current docs in the wiki page [[resources]].
 
 ## Objectives for community bonding period
