@@ -1,6 +1,6 @@
 # FAQ
 
-These notes are gathered from every post in [mdnalysis-discussion](https://groups.google.com/forum/#!forum/mdnalysis-discussion) from October 1st 2018 to August 21st 2019 (UTC). 
+These notes are gathered from every post in [mdnalysis-discussion](https://groups.google.com/forum/#!forum/mdnalysis-discussion) from October 1st 2018 to August 21st 2019 (UTC). Release 0.19.0 came out on October 10th, 2018.
 
 Out of 133 posts, these were the broad topics:
 - [Analysis (42)](#Analysis)
