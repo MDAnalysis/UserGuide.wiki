@@ -5,8 +5,8 @@ These notes are gathered from every post in [mdnalysis-discussion](https://group
 Out of 133 posts, these were the broad topics:
 - [Analysis (42)](#Analysis)
 - [Universe I/O (18)](#Universe)
-- Irrelevant, i.e. not about MDAnalysis (14)
-- Google Summer of Code (11)
+- Irrelevant, i.e. not about MDAnalysis (14) (Not covered here)
+- Google Summer of Code (11) (Not covered here)
 - Topology (9)
 - AtomGroup (9)
 - Selection (9)
