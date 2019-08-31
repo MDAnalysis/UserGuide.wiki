@@ -3,7 +3,7 @@ A brief description of deliverables for Google Season of Docs, ordered by priori
 ## September
 ### [Introductory pages](https://github.com/MDAnalysis/UserGuide/milestone/4)
 
-- [ ] A page on installing MDAnalysis
+- [x] A page on installing MDAnalysis
 - [ ] A quick start notebook with the following sections:
    - Link to page on installation.
    - Load in a Universe.
