@@ -7,18 +7,18 @@ Out of 133 posts, these were the broad topics:
 - [Universe I/O (19)](#Universe)
 - Irrelevant, i.e. not about MDAnalysis (14) (Not covered here)
 - Google Summer of Code (11) (Not covered here)
-- Topology (9)
-- AtomGroup (9)
-- Selection (9)
+- Topology (10)
+- [AtomGroup/ResidueGroup (5)](#AtomGroup/ResidueGroup)
+- [Selection (9)](#Selection)
 - Package stuff (5)
 - Installation (4)
-- Trajectory (2)
+- Trajectory (3)
+- Universe (3)
 - PMDA/large data (2)
 - Questions due to updates (2)
 - Development (2)
 - Getting started (1)
 - Units (1)
-- Universe dimensions (1)
 
 ## Analysis
 Understandably, questions about analysis were the largest proportion. These loosely fell into several subcategories.
@@ -52,7 +52,24 @@ Understandably, questions about analysis were the largest proportion. These loos
 | Category | # | Notes | Solution | Links |
 | -------- | - | ----- | -------- | ----- |
 | Adding TopologyAttr | 4 | How to add topology attributes -- especially bfactor vs tempfactor. | Describe this in a Topology Manipulation section, as well as having examples in notebooks as a way to visualise analysis. | <ul><li>[Assign additional attribute "name" to atom group](https://groups.google.com/forum/#!topic/mdnalysis-discussion/yYuqpnmCGb8)</li><li>[Create a PDB file with the b-factor colored by RMSF -problem](https://groups.google.com/forum/#!topic/mdnalysis-discussion/G1OKQWiiCx0)</li><li>[Adding new attributes to atoms](https://groups.google.com/forum/#!topic/mdnalysis-discussion/a39hnaFo9TA)</li><li>[Hydrogen bond calculation using lammps file format](https://groups.google.com/forum/#!topic/mdnalysis-discussion/qKt89ZppEOE)</li></ul>
-| Guessing topology information | 2 | Guessing bonds or elements. | Be clear about what is/can be guessed. | <ul><li>[Generate topology attributes as bonds and angles](https://groups.google.com/forum/#!topic/mdnalysis-discussion/c30e49dIgZA)</li><li>[Re: [mdnalysis-discussion] Assign additional attributes to atoms object](https://groups.google.com/forum/#!topic/mdnalysis-discussion/kk7Aospb3Nc)</li></ul>
+| Guessing topology information | 3 | Guessing bonds or elements. | Be clear about what is/can be guessed. | <ul><li>[Generate topology attributes as bonds and angles](https://groups.google.com/forum/#!topic/mdnalysis-discussion/c30e49dIgZA)</li><li>[Re: [mdnalysis-discussion] Assign additional attributes to atoms object](https://groups.google.com/forum/#!topic/mdnalysis-discussion/kk7Aospb3Nc)</li><li>[Access atom elements](https://groups.google.com/forum/#!topic/mdnalysis-discussion/yBSZ4uD7JP8)</li></ul>
 | Modifying bonds | 2 | How to add, remove, or modify bonds. | Topology manipulation section | <ul><li>[Remove/add bond and move atoms](https://groups.google.com/forum/#!topic/mdnalysis-discussion/6ceuNCtgSlM)</li><li>[Changing bonds](https://groups.google.com/forum/#!topic/mdnalysis-discussion/YrUKmX00fxM)</li></ul>
 | Adding segment | 1 | How to add new segments. | Document this with other Group editing. | <ul><li>[Add chain IDs to protein files](https://groups.google.com/forum/#!topic/mdnalysis-discussion/yCbFpAPCYZI)</li></ul>
 
+## Selection
+
+| Category | # | Notes | Solution | Links |
+| -------- | - | ----- | -------- | ----- |
+| Selection command | 4 | Which string to use to get desired atom groups. | A comprehensive page on atom selection language -- this is as much MD knowledge as MDAnalysis. | <ul><li>[Selection of Same Water as Within a 3 Å Radius of Residue](https://groups.google.com/forum/#!topic/mdnalysis-discussion/BmTaa83Q7Ws)</li><li>[python could not convert string to float](https://groups.google.com/forum/#!topic/mdnalysis-discussion/Af6GtBjHM78)</li><li>[Center of mass of two different atoms](https://groups.google.com/forum/#!topic/mdnalysis-discussion/McmSKWr5aKI)</li><li>[Selections of atoms name for HB auto-correlation function](https://groups.google.com/forum/#!topic/mdnalysis-discussion/Ju_VqtbOFZ8)</li></ul>
+| Proper selection group | 2 | How to select the right AtomGroup for the analysis. | Notes on selection on the specific analysis pages. | <ul><li>[Regarding Angular distribution function](https://groups.google.com/forum/#!topic/mdnalysis-discussion/gTOApWxXIYk)</li><li>[RDF between centers of mass](https://groups.google.com/forum/#!topic/mdnalysis-discussion/wXOkshek548)</li></ul>
+| Using GROMACS index | 1 | Can we use .ndx files to select? | No, but awesome idea. | <ul><li>[Use Gromacs index file for quick atom selection](https://groups.google.com/forum/#!topic/mdnalysis-discussion/Hmn_YzYG_Gw)</li></ul>
+| Dynamic evaluation | 1 | Does the selection update over the analysis? | Yes, needs a note on the analysis page. | <ul><li>[Details about selections for MSD in Water dynamics analysis](https://groups.google.com/forum/#!topic/mdnalysis-discussion/6jfTjyysjc8)</li></ul>
+| Ranked selection | 1 | Selecting the 10 nearest atoms. | The solution is neat and could be a notebook. | <ul><li>[Finding the nearest atoms around a given atoms](https://groups.google.com/forum/#!topic/mdnalysis-discussion/G5eX8K1sPA4)</li></ul>
+
+## AtomGroup / ResidueGroup
+
+| Category | # | Notes | Solution | Links |
+| -------- | - | ----- | -------- | ----- |
+| Transformation | 2 | How to transform molecules. | A notebook on transformations | <ul><li>[Align and rotate multiple pdb files](https://groups.google.com/forum/#!topic/mdnalysis-discussion/H8YZKodaIXA)</li><li>[How to make the rotation take action on trajectory?](https://groups.google.com/forum/#!topic/mdnalysis-discussion/lSkaEden1xo)</li></ul>
+| Attributes | 2 | Getting/setting attributes | A concise API reference | <ul><li>[How to get a list with resids of a selection](https://groups.google.com/forum/#!topic/mdnalysis-discussion/73LJ3MHokbc)</li><li>[convert the list of atom positions to .gro file](https://groups.google.com/forum/#!topic/mdnalysis-discussion/nzwWda9FJEE)</li></ul>
+| Group behaviour | 1 | OOP behaviour | Describe clearly how Groups work in docs. | <ul><li>[Atomgrp bug or intended behavior?](https://groups.google.com/forum/#!topic/mdnalysis-discussion/N4cDllJWAeg)</li></ul>
