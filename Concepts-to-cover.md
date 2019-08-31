@@ -4,7 +4,7 @@ These notes are gathered from every post in [mdnalysis-discussion](https://group
 
 Out of 133 posts, these were the broad topics:
 - [Analysis (42)](#Analysis)
-- [Universe I/O (18)](#Universe)
+- [Universe I/O (19)](#Universe)
 - Irrelevant, i.e. not about MDAnalysis (14) (Not covered here)
 - Google Summer of Code (11) (Not covered here)
 - Topology (9)
@@ -12,7 +12,7 @@ Out of 133 posts, these were the broad topics:
 - Selection (9)
 - Package stuff (5)
 - Installation (4)
-- Trajectory (3)
+- Trajectory (2)
 - PMDA/large data (2)
 - Questions due to updates (2)
 - Development (2)
@@ -45,3 +45,14 @@ Understandably, questions about analysis were the largest proportion. These loos
 | Memory | 2 | Problems with large data | Notes on how memory works in MDAnalysis, and pointer to PMDA | <ul><li>[Issue with opening a NC trajectory file](https://groups.google.com/forum/#!topic/mdnalysis-discussion/tBb6mbizwVk)</li><li>[Loading very large trajectories](https://groups.google.com/forum/#!topic/mdnalysis-discussion/vD5anPXoAoI)</li></ul>
 | General MD | 1 | Mismatch between TPR and GRO | Perhaps mention this as a possibility? | <ul><li>[Residue numbering changes from pdb to mda.universe](https://groups.google.com/forum/#!topic/mdnalysis-discussion/WBJNyiVlPL4)</li></ul>
 | Paths | 1 | Python/path issue | Add a note in a notebook "Change this for your file" | <ul><li>[Loading the gro and xtc file issues](https://groups.google.com/forum/#!topic/mdnalysis-discussion/tW-LwkVZEQw)</li></ul>
+| Trajectory slicing | 1 | Loading in a trajectory in steps | Note that this isn't possible. | <ul><li>[Slice universe when initializing it](https://groups.google.com/forum/#!topic/mdnalysis-discussion/gXZpU8kktgM)</li></ul>
+
+## Topology
+
+| Category | # | Notes | Solution | Links |
+| -------- | - | ----- | -------- | ----- |
+| Adding TopologyAttr | 4 | How to add topology attributes -- especially bfactor vs tempfactor. | Describe this in a Topology Manipulation section, as well as having examples in notebooks as a way to visualise analysis. | <ul><li>[Assign additional attribute "name" to atom group](https://groups.google.com/forum/#!topic/mdnalysis-discussion/yYuqpnmCGb8)</li><li>[Create a PDB file with the b-factor colored by RMSF -problem](https://groups.google.com/forum/#!topic/mdnalysis-discussion/G1OKQWiiCx0)</li><li>[Adding new attributes to atoms](https://groups.google.com/forum/#!topic/mdnalysis-discussion/a39hnaFo9TA)</li><li>[Hydrogen bond calculation using lammps file format](https://groups.google.com/forum/#!topic/mdnalysis-discussion/qKt89ZppEOE)</li></ul>
+| Guessing topology information | 2 | Guessing bonds or elements. | Be clear about what is/can be guessed. | <ul><li>[Generate topology attributes as bonds and angles](https://groups.google.com/forum/#!topic/mdnalysis-discussion/c30e49dIgZA)</li><li>[Re: [mdnalysis-discussion] Assign additional attributes to atoms object](https://groups.google.com/forum/#!topic/mdnalysis-discussion/kk7Aospb3Nc)</li></ul>
+| Modifying bonds | 2 | How to add, remove, or modify bonds. | Topology manipulation section | <ul><li>[Remove/add bond and move atoms](https://groups.google.com/forum/#!topic/mdnalysis-discussion/6ceuNCtgSlM)</li><li>[Changing bonds](https://groups.google.com/forum/#!topic/mdnalysis-discussion/YrUKmX00fxM)</li></ul>
+| Adding segment | 1 | How to add new segments. | Document this with other Group editing. | <ul><li>[Add chain IDs to protein files](https://groups.google.com/forum/#!topic/mdnalysis-discussion/yCbFpAPCYZI)</li></ul>
+
