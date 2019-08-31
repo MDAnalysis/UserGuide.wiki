@@ -4,21 +4,20 @@ These notes are gathered from every post in [mdnalysis-discussion](https://group
 
 Out of 133 posts, these were the broad topics:
 - [Analysis (42)](#Analysis)
-- [Universe I/O (19)](#Universe)
+- [Universe I/O (20)](#Universe)
 - Irrelevant, i.e. not about MDAnalysis (14) (Not covered here)
 - Google Summer of Code (11) (Not covered here)
-- Topology (10)
-- [AtomGroup/ResidueGroup (5)](#AtomGroup/ResidueGroup)
+- [Topology (10)](#Topology)
+- [AtomGroup/ResidueGroup (5)](#atomgroup--residuegroup)
 - [Selection (9)](#Selection)
-- Package stuff (5)
-- Installation (4)
-- Trajectory (3)
-- Universe (3)
-- PMDA/large data (2)
-- Questions due to updates (2)
-- Development (2)
-- Getting started (1)
-- Units (1)
+- Package stuff, i.e. dependencies / failing tests / bugs (5) (Not covered here)
+- Installation issues (4) (Not covered here)
+- [Universe (3)](#Universe)
+- [Trajectory (2)](#Other)
+- [PMDA/large data (2)](#Other)
+- Questions due to updates (2) (not covered)
+- Development (2) (not covered)
+- [Units (1)](#Other)
 
 ## Analysis
 Understandably, questions about analysis were the largest proportion. These loosely fell into several subcategories.
@@ -43,8 +42,8 @@ Understandably, questions about analysis were the largest proportion. These loos
 | Incompatible format | 2 | How formats work | Notes on MD format pages about their behaviour | <ul><li>[Lamps dump with more than 5 atom_style arguments](https://groups.google.com/forum/#!topic/mdnalysis-discussion/XzkQ-scJxLc)</li><li>[Loading .gro filetype trajectory](https://groups.google.com/forum/#!topic/mdnalysis-discussion/M0Cf9nOg-XE)</li></ul>
 | Write trajectory | 2 | How to write a trajectory | Notebook and in Quickstart guide | <ul><li>[Regarding dat file fomating](https://groups.google.com/forum/#!topic/mdnalysis-discussion/PvtwvnfQnXw)</li><li>[How to save coordinates array as a trajectory?](https://groups.google.com/forum/#!topic/mdnalysis-discussion/A5zDhIyH8GI)</li></ul>
 | Memory | 2 | Problems with large data | Notes on how memory works in MDAnalysis, and pointer to PMDA | <ul><li>[Issue with opening a NC trajectory file](https://groups.google.com/forum/#!topic/mdnalysis-discussion/tBb6mbizwVk)</li><li>[Loading very large trajectories](https://groups.google.com/forum/#!topic/mdnalysis-discussion/vD5anPXoAoI)</li></ul>
+| Paths | 2 | Python/path issue | Add a note in a notebook "Change this for your file" | <ul><li>[Loading the gro and xtc file issues](https://groups.google.com/forum/#!topic/mdnalysis-discussion/tW-LwkVZEQw)</li><li>[Loading new DCDs and PSFs](https://groups.google.com/forum/#!topic/mdnalysis-discussion/I5ZqdZvy9kA)</li></ul>
 | General MD | 1 | Mismatch between TPR and GRO | Perhaps mention this as a possibility? | <ul><li>[Residue numbering changes from pdb to mda.universe](https://groups.google.com/forum/#!topic/mdnalysis-discussion/WBJNyiVlPL4)</li></ul>
-| Paths | 1 | Python/path issue | Add a note in a notebook "Change this for your file" | <ul><li>[Loading the gro and xtc file issues](https://groups.google.com/forum/#!topic/mdnalysis-discussion/tW-LwkVZEQw)</li></ul>
 | Trajectory slicing | 1 | Loading in a trajectory in steps | Note that this isn't possible. | <ul><li>[Slice universe when initializing it](https://groups.google.com/forum/#!topic/mdnalysis-discussion/gXZpU8kktgM)</li></ul>
 
 ## Topology
@@ -73,3 +72,16 @@ Understandably, questions about analysis were the largest proportion. These loos
 | Transformation | 2 | How to transform molecules. | A notebook on transformations | <ul><li>[Align and rotate multiple pdb files](https://groups.google.com/forum/#!topic/mdnalysis-discussion/H8YZKodaIXA)</li><li>[How to make the rotation take action on trajectory?](https://groups.google.com/forum/#!topic/mdnalysis-discussion/lSkaEden1xo)</li></ul>
 | Attributes | 2 | Getting/setting attributes | A concise API reference | <ul><li>[How to get a list with resids of a selection](https://groups.google.com/forum/#!topic/mdnalysis-discussion/73LJ3MHokbc)</li><li>[convert the list of atom positions to .gro file](https://groups.google.com/forum/#!topic/mdnalysis-discussion/nzwWda9FJEE)</li></ul>
 | Group behaviour | 1 | OOP behaviour | Describe clearly how Groups work in docs. | <ul><li>[Atomgrp bug or intended behavior?](https://groups.google.com/forum/#!topic/mdnalysis-discussion/N4cDllJWAeg)</li></ul>
+
+## Universe
+| Category | # | Notes | Solution | Links |
+| -------- | - | ----- | -------- | ----- |
+| System building | 2 | Building molecules from coordinates by assigning TopologyAttrs | Include this in system building documentation | <ul><li>[How to write coordinates in a pdb format and choose residue names, chain ids etc...](https://groups.google.com/forum/#!topic/mdnalysis-discussion/rcDtHyvaF6g)</li><li>[Write a pdb from scratch](https://groups.google.com/forum/#!topic/mdnalysis-discussion/hBFX3PRm6xI)</li></ul>
+| Universe dimensions | 1 | Universe attributes | Concise API reference | <ul><li>[how to take the coordinates which define the simulation box](https://groups.google.com/forum/#!topic/mdnalysis-discussion/VDr7B5EealY)</li></ul>
+
+## Other
+| Category | # | Notes | Solution | Links |
+| -------- | - | ----- | -------- | ----- |
+| Trajectory | 2 | Dealing with dynamic positions | Point out `positions` changes and detail consequences. | <ul><li>[Assigning velocities to trajectory time steps](https://groups.google.com/forum/#!topic/mdnalysis-discussion/ppcDufYzf9A)</li><li>[Average structure of a trajectory](https://groups.google.com/forum/#!topic/mdnalysis-discussion/ub6tBmZGpbw)</li></ul>
+| PMDA | 2 | Dealing with large data | Outside the scope of this guide. Link to PMDA docs. | <ul><li>[working with large files in MDAnalysis on HPC Server](https://groups.google.com/forum/#!topic/mdnalysis-discussion/V_RBRO6ah6c)</li><li>[Using PMDA with hbond analysis of an MD trajectory](https://groups.google.com/forum/#!topic/mdnalysis-discussion/PKFTlxUBkPg)</li></ul>
+| Unit transformation | 1 | Transforming LJ units to conventional units | Possibly include this in the Units page. | <ul><li>[LAMMPS LJ (Lennard-Jones) units](https://groups.google.com/forum/#!topic/mdnalysis-discussion/65dSsFhDbhA)</li></ul>
