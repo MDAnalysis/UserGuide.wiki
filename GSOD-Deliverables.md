@@ -1,0 +1,1 @@
+A brief description of deliverables for Google Season of Docs, organised by priority.
