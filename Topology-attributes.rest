@@ -19,7 +19,7 @@ dihedrals     dihedrals                                                DATA     
 element       elements       atom element                              TOP, PRMTOP, PARM7             
 icode         icodes         atom insertion code                       MMTF              ,       PDB, ENT             ,       PDBQT               ,       PQR             ,       XPDB              
 impropers     impropers                                                DATA              ,       GSD             ,       PSF             ,       TOP, PRMTOP, PARM7             ,       TPR             ,       XML             
-mass          masses                                                   CONFIG                ,       CRD             ,       GMS             ,       GRO             ,       HISTORY                 ,       LAMMPSDUMP    MMP             ,       MMTF              ,       MOL2              ,       PDB, ENT             ,       PDBQT               ,       PQR             ,       TXYZ, ARC              ,       XPDB              ,       XYZ             
+mass          masses                                                   CONFIG                ,       CRD             ,       GMS             ,       GRO             ,       HISTORY                 ,       LAMMPSDUMP                   ,       MMTF              ,       MOL2              ,       PDB, ENT             ,       PDBQT               ,       PQR             ,       TXYZ, ARC              ,       XPDB              ,       XYZ             
 model         models         model number (from 0)                     MMTF              
 molnum        molnums        [molecules] number (from 0)               TPR             
 moltype       moltypes       [moleculetype] name                       TPR             
