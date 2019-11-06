@@ -1,3 +1,5 @@
+These tables below are generated from scripts.
+
 Non-connectivity attributes
 =============================
 
